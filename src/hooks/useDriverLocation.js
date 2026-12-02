@@ -1,8 +1,7 @@
 import { useEffect, useState } from 'react';
 import { io } from 'socket.io-client';
 import { useAuthStore } from '@/store/authStore';
-
-const SOCKET_URL = import.meta.env.VITE_SOCKET_URL || 'http://localhost:5000';
+import { SOCKET_URL } from '@/utils/serverUrls';
 
 /**
  * Live positions of every courier currently on a delivery.

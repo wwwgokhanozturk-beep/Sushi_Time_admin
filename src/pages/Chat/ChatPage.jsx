@@ -27,8 +27,7 @@ import { chatService } from '@/services/chatService';
 import { useAuthStore } from '@/store/authStore';
 import { useNotification } from '@/hooks/useNotification';
 import { useChatNotificationStore } from '@/store/chatNotificationStore';
-
-const SOCKET_URL = import.meta.env.VITE_SOCKET_URL || 'http://localhost:5000';
+import { SOCKET_URL } from '@/utils/serverUrls';
 
 const getCustomerName = (thread) =>
   thread?.customer?.name || thread?.customer?.phone || thread?.customer?.email || 'Customer';
