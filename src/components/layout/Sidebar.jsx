@@ -23,6 +23,7 @@ import SettingsIcon from "@mui/icons-material/Settings";
 import QrCode2Icon from "@mui/icons-material/QrCode2";
 import TwoWheelerIcon from "@mui/icons-material/TwoWheeler";
 import MapIcon from "@mui/icons-material/Map";
+import ViewQuiltIcon from "@mui/icons-material/ViewQuilt";
 import { useNavigate, useLocation } from "react-router-dom";
 import { SIDEBAR_WIDTH } from "@/utils/constants";
 import { useChatNotificationStore } from "@/store/chatNotificationStore";
@@ -33,6 +34,7 @@ const NAV_ITEMS = [
   { label: "Menü", icon: <RestaurantMenuIcon />, path: "/menu" },
   { label: "Kategoriler", icon: <CategoryIcon />, path: "/categories" },
   { label: "Kampanyalar", icon: <LocalOfferIcon />, path: "/promotions" },
+  { label: "Ana Sayfa Bannerları", icon: <ViewQuiltIcon />, path: "/home-banners" },
   { label: "Kullanıcılar", icon: <PeopleIcon />, path: "/users" },
   { label: "Kuryeler", icon: <TwoWheelerIcon />, path: "/drivers" },
   { label: "Kurye Haritası", icon: <MapIcon />, path: "/drivers/map" },

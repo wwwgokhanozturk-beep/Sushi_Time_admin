@@ -16,6 +16,7 @@ import DriversMapPage      from '@/pages/Drivers/DriversMapPage';
 import AnalyticsPage       from '@/pages/Analytics/AnalyticsPage';
 import PromotionsPage      from '@/pages/Promotions/PromotionsPage';
 import PromotionFormPage   from '@/pages/Promotions/PromotionFormPage';
+import HomeBannersPage     from '@/pages/HomeBanners/HomeBannersPage';
 import NotificationsPage   from '@/pages/Notifications/NotificationsPage';
 import ChatPage            from '@/pages/Chat/ChatPage';
 import SettingsPage        from '@/pages/Settings/SettingsPage';
@@ -53,6 +54,7 @@ export default function App() {
       <Route path="/promotions" element={<ProtectedRoute><PromotionsPage /></ProtectedRoute>} />
       <Route path="/promotions/new" element={<ProtectedRoute><PromotionFormPage /></ProtectedRoute>} />
       <Route path="/promotions/:id/edit" element={<ProtectedRoute><PromotionFormPage /></ProtectedRoute>} />
+      <Route path="/home-banners" element={<ProtectedRoute><HomeBannersPage /></ProtectedRoute>} />
       <Route path="/notifications" element={<ProtectedRoute><NotificationsPage /></ProtectedRoute>} />
       <Route path="/chat" element={<ProtectedRoute><ChatPage /></ProtectedRoute>} />
       <Route path="/settings" element={<ProtectedRoute><SettingsPage /></ProtectedRoute>} />
